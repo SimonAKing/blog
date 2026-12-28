@@ -128,7 +128,7 @@ Someone asked me whether a letter written this way still counts. I think the har
 
 *The same page, on a desk that doesn't exist.*
 
-You can watch the pen write a sample in your browser at [penhand.ink](https://penhand.ink/) before you install anything. The app is on the [App Store](https://apps.apple.com/app/id6841253303) and [Google Play](https://play.google.com/store/apps/details?id=am.mana.handwrite).
+You can try it before you install anything: type up to a page of your own and watch the pen write it in your browser, free, at [penhand.ink](https://penhand.ink/). The app is on the [App Store](https://apps.apple.com/app/id6841253303) and [Google Play](https://play.google.com/store/apps/details?id=am.mana.handwrite).
 
 ## Questions people ask about homework handwriting
 
@@ -138,7 +138,7 @@ You can watch the pen write a sample in your browser at [penhand.ink](https://pe
 
 **Is it a handwriting font or AI?** For English, a small AI model writes the pen strokes. Chinese and a number of other scripts are built from stroke data instead. Either way each word is drawn fresh, not typed in a font.
 
-**Can I turn homework into handwriting online?** The website lets you watch the pen write a sample. For your own text you need the app.
+**Can I turn homework into handwriting online?** Yes. Type or paste up to a page on the website, watch the pen write it, and download it as an image for free. For longer work, or to use your own handwriting, you need the app.
 
 **Can it use my own handwriting?** Yes. Write six words with your finger and it learns the style. Making your hand is free.
 
